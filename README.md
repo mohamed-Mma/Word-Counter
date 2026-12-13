@@ -1,30 +1,45 @@
-# WordCounter
+<div align="center">
 
-A fast, privacy-friendly word and character counting tool for writers, students, bloggers, journalists, and everyday text analysis.
+# WORD COUNTER
 
-**Live demo:** https://mohamed-mma.github.io/Word-Counter/
+**COUNT EVERY WORD. KNOW EVERY DETAIL.**
 
-## Features
+[![LIVE DEMO](https://img.shields.io/badge/LIVE-DEMO-FF8FB1?style=for-the-badge&labelColor=111111)](https://mohamed-mma.github.io/Word-Counter/) [![PRIVATE](https://img.shields.io/badge/100%25-LOCAL-5EEAA8?style=for-the-badge&labelColor=111111)](#)
 
-- Real-time word, character, sentence, and paragraph counts
-- Character count excluding spaces
-- Estimated reading time
-- 500-word progress indicator
-- Clear, sample, and copy actions
-- Dark and light themes persisted in the browser
-- Fully responsive glassmorphism interface
-- No backend and no account required
+</div>
 
-## Tech Stack
+<table>
+<tr><td width="55%" valign="top">
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- GitHub Pages
+## ⚡ LIVE STATS
 
-## Run Locally
+- Words
+- Characters
+- Characters excluding spaces
+- Sentences
+- Paragraphs
+- Reading time
+- 500-word progress
 
-No dependencies or build step are required.
+</td><td width="45%" valign="top">
+
+## 🧰 STACK
+
+```text
+HTML5
+CSS3
+VANILLA JS
+GITHUB PAGES
+```
+
+</td></tr>
+</table>
+
+## ✨ FEATURES
+
+Real-time counting, clear and copy actions, sample text, and persisted dark / light themes in a responsive glass-style interface.
+
+## 🚀 RUN
 
 ```bash
 git clone https://github.com/mohamed-Mma/Word-Counter.git
@@ -34,22 +49,8 @@ python -m http.server 8080
 
 Open `http://localhost:8080`.
 
-You can also open `index.html` directly in a modern browser.
+<div align="center">
 
-## Project Structure
+**Built by [Mohamed Mahmoud](https://github.com/mohamed-Mma)**
 
-```text
-Word-Counter/
-├── index.html
-├── wordcount.svg
-├── android-chrome-192x192.png
-├── android-chrome-512x512.png
-├── apple-touch-icon.png
-├── favicon.ico
-├── site.webmanifest
-└── README.md
-```
-
-## Author
-
-Built by [Mohamed Mahmoud](https://github.com/mohamed-Mma).
+</div>
